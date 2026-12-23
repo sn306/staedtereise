@@ -1,0 +1,194 @@
+:root {
+  --dunkel: #1d3557;
+  --akzent: #e76f51;
+  --hell: #f6f4ef;
+  --text: #2b2d42;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--hell);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 15px 30px;
+  background: var(--dunkel);
+  position: sticky;
+  top: 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+}
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+nav {
+  display: flex;
+  gap: 20px;
+}
+nav a:hover {
+  color: var(--akzent);
+}
+
+.hero {
+  background: linear-gradient(135deg, var(--dunkel), #457b9d);
+  color: white;
+  text-align: center;
+  padding: 90px 20px;
+}
+.hero h1 {
+  margin: 0 0 10px;
+  font-size: 44px;
+}
+.hero p {
+  max-width: 600px;
+  margin: 0 auto 25px;
+  font-size: 18px;
+}
+.hero.klein {
+  padding: 60px 20px;
+}
+
+.knopf {
+  display: inline-block;
+  background: var(--akzent);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 0.2s;
+}
+.knopf:hover {
+  transform: scale(1.05);
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 20px 50px;
+}
+h2 {
+  color: var(--dunkel);
+  text-align: center;
+  margin-top: 40px;
+}
+
+.karten {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.karte {
+  flex: 1;
+  min-width: 260px;
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s;
+}
+.karte:hover {
+  transform: translateY(-5px);
+}
+.karte .farbe {
+  height: 120px;
+  background: linear-gradient(135deg, var(--akzent), #f4a261);
+}
+.karte h3 {
+  margin: 15px 20px 5px;
+  color: var(--dunkel);
+}
+.karte p {
+  margin: 0 20px 15px;
+}
+.karte a {
+  display: block;
+  margin: 0 20px 20px;
+  color: var(--akzent);
+  font-weight: bold;
+}
+
+.stadt table {
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: white;
+}
+.stadt th,
+.stadt td {
+  padding: 10px 15px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+.stadt th {
+  width: 40%;
+  color: var(--dunkel);
+}
+
+.tipps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.tipp {
+  flex: 1;
+  min-width: 220px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  border-top: 5px solid var(--akzent);
+}
+.tipp h3 {
+  margin-top: 0;
+  color: var(--dunkel);
+}
+
+.hinweis {
+  background: #fff3e0;
+  border-left: 5px solid var(--akzent);
+  padding: 15px 20px;
+  border-radius: 6px;
+}
+.team {
+  text-align: center;
+}
+.zurueck {
+  text-align: center;
+  margin-top: 40px;
+}
+
+footer {
+  background: var(--dunkel);
+  color: #cbd5e1;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  header {
+    justify-content: center;
+  }
+  .hero h1 {
+    font-size: 32px;
+  }
+}
